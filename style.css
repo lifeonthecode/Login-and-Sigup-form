@@ -1,0 +1,122 @@
+
+/* google font inter  */
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Inter', sans-serif;
+}
+
+.container {
+    width: 100%;
+    height: 100dvh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url('./bg.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.form_wrapper {
+    max-width: 1066px;
+    width: 100%;
+    max-height: 788px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    background: #1f2c64;
+}
+.form_image_wrapper {
+    height: 100%;
+    width: 100%;
+}
+.form_image_wrapper img {
+    max-width: 544px;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 16px 0px 0px 16px;
+}
+
+.form_wrapper form {
+    max-width: 520px;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 24px;
+    padding-right: 30px;
+}
+
+form h2 {
+    font-size: 40px;
+    font-weight: 700;
+    color: white;
+    text-transform: capitalize;
+    text-align: center;
+}
+form p {
+    font-size: 15px;
+    font-weight: 400;
+    color: white;
+    text-align: center;
+}
+.input_controller {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.input_controller label {
+    font-size: 16px;
+    font-weight: 500;
+    color: white;
+    text-transform: capitalize;
+}
+.input_controller input {
+    height: 48px;
+    width: 100%;
+    outline: none;
+    padding: 0 16px;
+    font-size: 16px;
+    font-weight: 400;
+    background: linear-gradient(#3e4575 41%, #3e4575 100%);
+    border: 2px solid #0e435c;
+    border-radius: 15px;
+    color: white;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+form p a {
+    color: #00cffd;
+}
+
+form button{
+    height: 48px;
+    width: 100%;
+    border: none;
+    outline: none;
+    background: #00cffd;
+    border-radius: 15px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #1f2c64;
+    text-transform: capitalize;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
